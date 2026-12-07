@@ -1,8 +1,9 @@
 <h1 align="center">VYSHNAVI POCHARAM</h1>
-
-### Computer Science Graduate | Aspiring Java Full Stack Developer
-
+<h3 align="center">
+  Computer Science Graduate | Aspiring Java Full Stack Developer
+</h3>
 <p align="center">
+  
   <a href="https://github.com/Pocharamvyshnavi">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
   </a>
