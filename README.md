@@ -1,4 +1,4 @@
-#                      VYSHNAVI POCHARAM
+<h1 align="center">VYSHNAVI POCHARAM</h1>
 
 ### Computer Science Graduate | Aspiring Java Full Stack Developer
 
@@ -120,12 +120,24 @@ Computer Science graduate specializing in AI & ML, with a strong foundation in p
 
 ## CERTIFICATIONS
 
-- Data Analytics & Visualization – Accenture
-- Python for Beginners – Infosys Springboard
-- MySQL Tutorial – Mindluster
-- AI for Everyone – IBM
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" width="90" alt="IBM"/>
+  <br/>
+  <b>AI for Everyone – IBM</b>
+  <br/><br/>
 
----
+  <img src="https://cdn.simpleicons.org/accenture/A100FF" width="100" alt="Accenture"/>
+  <br/>
+  <b>Data Analytics & Visualization – Accenture</b>
+  <br/><br/>
+
+  <img src="https://cdn.simpleicons.org/infosys/007CC3" width="90" alt="Infosys"/>
+  <br/>
+  <b>Python for Beginners – Infosys Springboard</b>
+  <br/><br/>
+
+  <b>MySQL Tutorial – Mindluster</b>
+</p>
 
 ## ACHIEVEMENTS
 
