@@ -121,24 +121,16 @@ Computer Science graduate specializing in AI & ML, with a strong foundation in p
 
 ## CERTIFICATIONS
 
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" width="90" alt="IBM"/>
-  <br/>
-  <b>AI for Everyone – IBM</b>
-  <br/><br/>
+- AI for Everyone – IBM
+  <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" width="35" alt="IBM Logo"/>
 
-  <img src="https://cdn.simpleicons.org/accenture/A100FF" width="100" alt="Accenture"/>
-  <br/>
-  <b>Data Analytics & Visualization – Accenture</b>
-  <br/><br/>
+- Data Analytics & Visualization – Accenture
+  <img src="https://cdn.simpleicons.org/accenture/A100FF" width="35" alt="Accenture Logo"/>
 
-  <img src="https://cdn.simpleicons.org/infosys/007CC3" width="90" alt="Infosys"/>
-  <br/>
-  <b>Python for Beginners – Infosys Springboard</b>
-  <br/><br/>
+- Python for Beginners – Infosys Springboard
+  <img src="https://cdn.simpleicons.org/infosys/007CC3" width="35" alt="Infosys Logo"/>
 
-  <b>MySQL Tutorial – Mindluster</b>
-</p>
+- MySQL Tutorial – Mindluster
 
 ## ACHIEVEMENTS
 
