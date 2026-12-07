@@ -1,4 +1,3 @@
-
 # VYSHNAVI POCHARAM
 
 ### Computer Science Graduate | Aspiring Java Full Stack Developer
@@ -16,20 +15,14 @@
 </p>
 
 <p align="center">
-  <b>Java | Python | SQL | Data Structures & Algorithms | Web Technologies</b>
+  **Java | Python | SQL | DSA | Web Technologies | Mainframe**
 </p>
 
 ---
 
 ## ABOUT ME
 
-I am a Computer Science and Engineering graduate specializing in Artificial Intelligence and Machine Learning, with a strong foundation in programming, database management, and software development.
-
-I have gained industry exposure through my **Mainframe Internship at Evernorth (The Cigna Group)**, where I worked with COBOL, JCL, DB2, VSAM, and enterprise batch applications.
-
-Currently, I am expanding my technical expertise in **Java Full Stack Development**, focusing on strengthening Java programming, Data Structures & Algorithms, SQL, frontend technologies, and backend development.
-
-I am passionate about continuous learning, problem-solving, exploring new technologies, and building practical software solutions.
+Computer Science graduate specializing in AI & ML, with a strong foundation in programming, databases and software development. Experienced in enterprise mainframe applications through an internship at **Evernorth (The Cigna Group)**. Currently strengthening my software development and problem-solving skills.
 
 ---
 
@@ -44,25 +37,23 @@ I am passionate about continuous learning, problem-solving, exploring new techno
 **January 2026 – July 2026 | Hyderabad, India**
 
 - Worked on **NPB (National Prescription Processing)** batch applications in an enterprise mainframe environment.
-- Worked with **COBOL, JCL, DB2, and VSAM** to understand application workflows and data dependencies.
-- Analyzed business requirements and contributed to batch job processing and data validation.
-- Gained practical exposure to enterprise application workflows, batch processing, and data management.
+- Worked with **COBOL, JCL, DB2 and VSAM** to understand application workflows and data dependencies.
+- Contributed to batch job processing, requirement analysis and data validation.
 
-**Technologies & Skills**
+**Technologies**
 
 <p>
   <img src="https://img.shields.io/badge/COBOL-00599C?style=flat-square" />
   <img src="https://img.shields.io/badge/JCL-00599C?style=flat-square" />
   <img src="https://img.shields.io/badge/DB2-052FAD?style=flat-square&logo=ibm" />
   <img src="https://img.shields.io/badge/VSAM-00599C?style=flat-square" />
-  <img src="https://img.shields.io/badge/Mainframe-Enterprise-blue?style=flat-square" />
 </p>
 
 ---
 
 ## TECHNICAL SKILLS
 
-### Programming Languages
+**Programming Languages**
 
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
@@ -71,21 +62,21 @@ I am passionate about continuous learning, problem-solving, exploring new techno
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 </p>
 
-### Web Technologies
+**Web Technologies**
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
 </p>
 
-### Databases
+**Databases**
 
 <p>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/IBM_DB2-052FAD?style=flat-square&logo=ibm&logoColor=white" />
 </p>
 
-### Mainframe Technologies
+**Mainframe Technologies**
 
 <p>
   <img src="https://img.shields.io/badge/COBOL-00599C?style=flat-square" />
@@ -94,7 +85,7 @@ I am passionate about continuous learning, problem-solving, exploring new techno
   <img src="https://img.shields.io/badge/CICS-00599C?style=flat-square" />
 </p>
 
-### Tools & Platforms
+**Tools & Platforms**
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
@@ -104,69 +95,30 @@ I am passionate about continuous learning, problem-solving, exploring new techno
   <img src="https://img.shields.io/badge/TN3270-555555?style=flat-square" />
 </p>
 
-### Core Computer Science
-
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Operating Systems
-- Computer Networks
-- Problem Solving
+**Core Concepts:** Data Structures & Algorithms | OOP | DBMS | Operating Systems | Computer Networks | Problem Solving
 
 ---
 
-## JAVA FULL STACK DEVELOPMENT
-
-Currently learning and strengthening my knowledge in Java Full Stack Development.
-
-**Areas of Learning**
-
-- Core Java and Advanced Java
-- Object-Oriented Programming
-- Data Structures & Algorithms
-- JDBC and Hibernate
-- Spring Framework and Spring Boot
-- HTML, CSS and JavaScript
-- SQL and Database Management
-- REST API Development
-- Frontend and Backend Integration
-
----
-
-## FEATURED PROJECTS
+## PROJECTS
 
 ### 1. Early Prediction of Heart Attack (CHD Prediction)
 
-**Project Overview**
-
-Developed a deep learning-based prediction system to identify Coronary Heart Disease (CHD) risks at an early stage.
-
-**Key Contributions**
-
-- Implemented a hybrid **O-SBGC-LSTM** model to analyze health-related data.
-- Integrated the **EOA optimization algorithm** to optimize model parameters.
-- Focused on improving prediction performance through a hybrid deep learning approach.
+- Developed a deep learning-based system for early Coronary Heart Disease risk prediction.
+- Implemented a hybrid **O-SBGC-LSTM** model with the EOA optimization algorithm.
 
 **Technologies:** Deep Learning | O-SBGC-LSTM | EOA
 
 ### 2. College Task Management System
 
-**Project Overview**
-
-Developed a web-based task management application to help college students and staff efficiently manage and track academic activities.
-
-**Key Contributions**
-
-- Implemented task creation, assignment, and tracking functionalities.
-- Developed role-based access for students and staff.
+- Developed a web-based application for managing and tracking academic tasks.
+- Implemented task creation, assignment, tracking and role-based access.
 - Used PHP and MySQL for backend development and database management.
-- Utilized XAMPP as the local development environment.
 
 **Technologies:** PHP | MySQL | HTML | CSS | XAMPP
 
 ---
 
-## CERTIFICATIONS & TRAINING
+## CERTIFICATIONS
 
 - Data Analytics & Visualization – Accenture
 - Python for Beginners – Infosys Springboard
@@ -175,7 +127,7 @@ Developed a web-based task management application to help college students and s
 
 ---
 
-## AWARDS & ACHIEVEMENTS
+## ACHIEVEMENTS
 
 - Secured **Telangana State Rank 965** in TS-ECET 2023.
 - Participated in **EduHacks 1.0**, a 24-hour hackathon organized by Vedaverse.
@@ -183,14 +135,9 @@ Developed a web-based task management application to help college students and s
 
 ---
 
-## AREAS OF INTEREST
+## CAREER FOCUS
 
-- Java Full Stack Development
-- Software Development
-- Data Structures & Algorithms
-- Backend Development
-- Database Management
-- Artificial Intelligence & Machine Learning
+**Aspiring Java Full Stack Developer | Software Development | Problem Solving**
 
 ---
 
@@ -216,16 +163,13 @@ Developed a web-based task management application to help college students and s
   <a href="https://www.linkedin.com/in/vyshnavi-pocharam-76aaa22b4">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://github.com/Pocharamvyshnavi">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
 </p>
 
 <p align="center">
-  <i>Committed to continuous learning, strengthening technical expertise, and building meaningful software solutions.</i>
+  <i>Continuously learning, improving, and building meaningful software solutions.</i>
 </p>
 
 <p align="center">
-  <b>Thank you for visiting my profile!</b>
+  **Thank you for visiting my profile!**
 </p>
 
