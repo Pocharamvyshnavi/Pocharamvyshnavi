@@ -1,16 +1,25 @@
-&#x20;\<h1 align="center">VYSHNAVI POCHARAM\</h1>
 
-\<h3 align="center">Computer Science Graduate | Aspiring Java Full Stack Developer\</h3>
+<h1 align="center">VYSHNAVI POCHARAM</h1>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Pocharamvyshnavi](https://github.com/Pocharamvyshnavi)">\<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" />\</a>
-&#x20; \<a href="[https://www.linkedin.com/in/vyshnavi-pocharam-76aaa22b4](https://www.linkedin.com/in/vyshnavi-pocharam-76aaa22b4)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />\</a>
-&#x20; \<a href="mailto\:vyshnavipocharam57\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />\</a>
-\</p>
+<h3 align="center">
+  Computer Science Graduate | Aspiring Java Full Stack Developer
+</h3>
 
-\<p align="center">
-&#x20; \<b>☕ Java | 🐍 Python | 🗄️ SQL | 🧠 DSA | 🌐 Web Technologies | 💻 Mainframe\</b>
-\</p>
+<p align="center">
+  <a href="https://github.com/Pocharamvyshnavi">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/vyshnavi-pocharam-76aaa22b4">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:vyshnavipocharam57@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  **☕ Java | 🐍 Python | 🗄️ SQL | 🧠 DSA | 🌐 Web Technologies | 💻 Mainframe**
+</p>
 
 ---
 
@@ -22,9 +31,9 @@ Computer Science graduate specializing in AI & ML, with a strong foundation in p
 
 ## 💼 PROFESSIONAL EXPERIENCE
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/EVERNORTH-The%20Cigna%20Group-00529B?style=for-the-badge](https://img.shields.io/badge/EVERNORTH-The%20Cigna%20Group-00529B?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/EVERNORTH-The%20Cigna%20Group-00529B?style=for-the-badge" />
+</p>
 
 ### 🏢 Mainframe Intern | Evernorth (The Cigna Group)
 
@@ -36,12 +45,12 @@ Computer Science graduate specializing in AI & ML, with a strong foundation in p
 
 **🛠️ Technologies**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/COBOL-00599C?style=flat-square](https://img.shields.io/badge/COBOL-00599C?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/JCL-00599C?style=flat-square](https://img.shields.io/badge/JCL-00599C?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/DB2-052FAD?style=flat-square&logo=ibm](https://img.shields.io/badge/DB2-052FAD?style=flat-square\&logo=ibm)" />
-&#x20; \<img src="[https://img.shields.io/badge/VSAM-00599C?style=flat-square](https://img.shields.io/badge/VSAM-00599C?style=flat-square)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/COBOL-00599C?style=flat-square" />
+  <img src="https://img.shields.io/badge/JCL-00599C?style=flat-square" />
+  <img src="https://img.shields.io/badge/DB2-052FAD?style=flat-square&logo=ibm" />
+  <img src="https://img.shields.io/badge/VSAM-00599C?style=flat-square" />
+</p>
 
 ---
 
@@ -49,34 +58,45 @@ Computer Science graduate specializing in AI & ML, with a strong foundation in p
 
 **💻 Programming Languages**
 
-\<p>   \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
 
 **🌐 Web Technologies**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+</p>
 
 **🗄️ Databases**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/IBM_DB2-052FAD?style=flat-square&logo=ibm&logoColor=white](https://img.shields.io/badge/IBM_DB2-052FAD?style=flat-square\&logo=ibm\&logoColor=white)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/IBM_DB2-052FAD?style=flat-square&logo=ibm&logoColor=white" />
+</p>
 
 **🖥️ Mainframe Technologies**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/COBOL-00599C?style=flat-square](https://img.shields.io/badge/COBOL-00599C?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/JCL-00599C?style=flat-square](https://img.shields.io/badge/JCL-00599C?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/VSAM-00599C?style=flat-square](https://img.shields.io/badge/VSAM-00599C?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/CICS-00599C?style=flat-square](https://img.shields.io/badge/CICS-00599C?style=flat-square)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/COBOL-00599C?style=flat-square" />
+  <img src="https://img.shields.io/badge/JCL-00599C?style=flat-square" />
+  <img src="https://img.shields.io/badge/VSAM-00599C?style=flat-square" />
+  <img src="https://img.shields.io/badge/CICS-00599C?style=flat-square" />
+</p>
 
 **⚙️ Tools & Platforms**
 
-\<p>   \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square\&logo=visualstudiocode\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white](https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square\&logo=xampp\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/TN3270-555555?style=flat-square](https://img.shields.io/badge/TN3270-555555?style=flat-square)" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white" />
+  <img src="https://img.shields.io/badge/TN3270-555555?style=flat-square" />
+</p>
 
 **🧠 Core Concepts:** Data Structures & Algorithms | OOP | DBMS | Operating Systems | Computer Networks | Problem Solving
 
@@ -103,13 +123,13 @@ Computer Science graduate specializing in AI & ML, with a strong foundation in p
 
 ## 🏅 CERTIFICATIONS
 
-- Data Analytics & Visualization – Accenture \<img src="[https://cdn.simpleicons.org/accenture/A100FF](https://cdn.simpleicons.org/accenture/A100FF)" width="38" alt="Accenture Logo" />
+- AI for Everyone – IBM <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" width="35" alt="IBM Logo" />
 
-- Python for Beginners – Infosys Springboard \<img src="[https://cdn.simpleicons.org/infosys/007CC3](https://cdn.simpleicons.org/infosys/007CC3)" width="38" alt="Infosys Logo" />
+- Data Analytics & Visualization – Accenture <img src="https://cdn.simpleicons.org/accenture/A100FF" width="35" alt="Accenture Logo" />
+
+- Python for Beginners – Infosys Springboard <img src="https://cdn.simpleicons.org/infosys/007CC3" width="35" alt="Infosys Logo" />
 
 - MySQL Tutorial – Mindluster
-
-- AI for Everyone – IBM \<img src="[https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg](https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg)" width="38" alt="IBM Logo" />
 
 ---
 
@@ -129,25 +149,34 @@ Computer Science graduate specializing in AI & ML, with a strong foundation in p
 
 ## 👩‍💻 CODING PROFILES
 
-\<p>
-&#x20; \<a href="[https://github.com/Pocharamvyshnavi](https://github.com/Pocharamvyshnavi)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-My_Repositories-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-My_Repositories-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="YOUR_LEETCODE_PROFILE_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-Coding_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Coding_Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />
-&#x20; \</a>
-\</p>
+<p>
+  <a href="https://github.com/Pocharamvyshnavi">
+    <img src="https://img.shields.io/badge/GitHub-My_Repositories-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="YOUR_LEETCODE_PROFILE_URL">
+    <img src="https://img.shields.io/badge/LeetCode-Coding_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+</p>
 
 ---
 
 ## 📬 CONNECT WITH ME
 
-\<p>   \<a href="mailto\:vyshnavipocharam57\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/vyshnavi-pocharam-76aaa22b4](https://www.linkedin.com/in/vyshnavi-pocharam-76aaa22b4)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="mailto:vyshnavipocharam57@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/vyshnavi-pocharam-76aaa22b4">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
-\<p align="center">   \<i>✨ Continuously learning, improving, and building meaningful software solutions.\</i> \</p>
+<p align="center">
+  <i>✨ Continuously learning, improving, and building meaningful software solutions.</i>
+</p>
 
-\<p align="center">
-&#x20; \<b>💙 Thank you for visiting my profile!\</b>
-\</p>
+<p align="center">
+  **💙 Thank you for visiting my profile!**
+</p>
 
 
