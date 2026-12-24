@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  **☕ Java | 🐍 Python | 🗄️ SQL | 🧠 DSA | 🌐 Web Technologies | 💻 Mainframe**
+  Java | Python |  SQL | DSA |  Web Technologies | Mainframe
 </p>
 
 ---
